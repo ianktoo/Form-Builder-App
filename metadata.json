@@ -1,0 +1,5 @@
+{
+  "name": "React Form Builder",
+  "description": "A comprehensive form builder application built with React, TypeScript, and Tailwind CSS. It allows users to create dynamic forms, view submissions, and analyze data through a dashboard. The application features a drag-and-drop interface for form creation and uses a simulated backend for data management.",
+  "requestFramePermissions": []
+}
